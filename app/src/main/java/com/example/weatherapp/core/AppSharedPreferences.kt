@@ -18,13 +18,13 @@ class AppSharedPreferences @Inject constructor(
 
     fun saveLocation(latitude: Float, longitude: Float) {
         sharedPreferences.edit {
-            putFloat(KEY_LATITUDE, latitude).putFloat(KEY_LONGITUDE, longitude)
+            putFloat(KEY_LATITUDE, latitude).putFloat(KEY_LONGITUDE, longitude).apply()
         }
     }
 
     fun saveLanguage(lang: String) {
         sharedPreferences.edit {
-            putString(LANGUAGE, lang)
+            putString(LANGUAGE, lang).apply()
         }
     }
 
